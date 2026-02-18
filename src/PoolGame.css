@@ -1,0 +1,164 @@
+.pool-game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 20px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.game-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px 30px;
+  border-radius: 10px;
+  min-width: 400px;
+}
+
+.player-indicator {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.2rem;
+}
+
+.label {
+  font-weight: bold;
+  color: #aaa;
+}
+
+.player-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  min-width: 120px;
+  text-align: center;
+}
+
+.player-badge.player-1 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.player-badge.player-2 {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.reset-btn {
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(245, 87, 108, 0.4);
+}
+
+.reset-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 87, 108, 0.6);
+}
+
+.reset-btn:active {
+  transform: translateY(0);
+}
+
+.canvas-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.pool-canvas {
+  display: block;
+  cursor: crosshair;
+  background: #1a5f1a;
+}
+
+.instructions {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: left;
+  border-left: 4px solid #f5576c;
+}
+
+.instructions h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #f5576c;
+}
+
+.instructions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.instructions li {
+  margin: 10px 0;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.instructions li:before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+}
+
+.instructions strong {
+  color: #f5576c;
+}
+
+@media (max-width: 900px) {
+  .pool-game-container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin: 10px 0;
+  }
+
+  .game-info {
+    flex-direction: column;
+    gap: 15px;
+    min-width: auto;
+    padding: 10px 20px;
+  }
+
+  .player-indicator {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .instructions {
+    max-width: 95vw;
+    padding: 15px;
+  }
+}
